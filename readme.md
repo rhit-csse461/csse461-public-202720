@@ -3,19 +3,33 @@
 
 # Overview
 
-This repository hosts the notebooks and in-class codebase for the lectures in CSSE 461. The rest of this Readme describes how to set up a Python environment to run the lecture code repo.
+This repository hosts the notebooks and in-class 
+codebase for the lectures in CSSE 461. The rest of 
+this readme describes how to set up a Python 
+environment to run the lecture code repo.
 
-Note that class projects may requirement a different environment. The project instructions will guide you in setting that up. This Readme will get you up and reading with the lecture materials in this repo.
+Note that class projects may requirement a different 
+environment. The project instructions will guide you 
+in setting that up. This readme will get you up and 
+running for with the lecture materials in this repo.
 
-All of the approaches below create a *virtual environment* called `csse461` for this course. That way
-you can install all sorts of strange packages for this course without messing up your system
-for other classes. 
+The instructions below create a *virtual environment* 
+just for running the code in this repository. That way
+you can install all sorts of strange packages for this 
+course without messing up your system for other classes. 
 
-Computer vision packages can be weird. I strongly recommend that you **don't install packages for this course to your default system Python**. Instead, use one or more virtual environments, per the instructions below.
+Computer vision packages can be weird. I strongly 
+recommend that you **don't install packages for this 
+course to your default system Python**. Instead, use 
+one or more virtual environments, per the instructions 
+below.
 
 ## uv Setup
 
-You don't need to go install Python. If you already have Python installed, these install instructions won't interfere with it. This will setup an encapsulated virtual environment just for this repo.
+You don't need to go install Python. If you already 
+have Python installed, these install instructions won't 
+interfere with it. This will setup an encapsulated 
+virtual environment just for this repo.
 
 ### 1. Install uv
 
@@ -61,4 +75,6 @@ uv run jupyter lab
 uv run python homework1.py
 ```
 
-**VS Code users:** open the course folder, then choose the `.venv` interpreter when prompted (or *Python: Select Interpreter* → `.venv`).
+**VS Code users:** open the course folder, then choose 
+the `.venv` interpreter when prompted (or *Python: 
+Select Interpreter* > `.venv`).
