@@ -24,6 +24,11 @@ course to your default system Python**. Instead, use
 one or more virtual environments, per the instructions 
 below.
 
+## Path Convention
+
+The notebooks in this repo are meant to be run with the 
+working directory set to the repo root.
+
 ## uv Setup
 
 You don't need to go install Python. If you already 
